@@ -1,2 +1,2 @@
-# advent25
-My solutions for https://adventofcode.com/2025
+# Advent of Code
+My solutions for https://adventofcode.com/
